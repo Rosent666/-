@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>深圳市恒科空调维修服务有限公司 — 空调维修·安装·清洗·保养</title>
+    <meta name="description" content="深圳市恒科空调维修服务有限公司，专业空调维修、安装、清洗、移机、加氟补漏、保养服务。服务深圳全城，2小时快速响应，价格透明，售后有保障。">
+    <meta name="keywords" content="深圳空调维修,深圳空调安装,深圳空调清洗,深圳空调移机,深圳加氟,罗湖空调维修,恒科空调">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph -->
+    <meta property="og:title" content="深圳市恒科空调维修服务有限公司">
+    <meta property="og:description" content="专业空调维修·安装·清洗·保养，深圳全城服务，2小时快速响应。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://你的域名.com">
+    <!-- 结构化数据：让搜索引擎直接显示电话和评分 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "深圳市恒科空调维修服务有限公司",
+      "telephone": "135-3778-0759",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "深圳市罗湖区东湖街道新平村105号101",
+        "addressLocality": "深圳",
+        "addressRegion": "广东",
+        "addressCountry": "CN"
+      },
+      "areaServed": "深圳",
+      "description": "专业空调维修、安装、清洗、保养一站式服务",
+      "url": "https://你的域名.com"
+    }
+    </script>
+    <style>
+        /* ===== 重置 & 基础 ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            color: #333;
+            background: #fff;
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; display: block; }
+        .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+        /* ===== 导航栏 ===== */
+        .navbar {
+            position: fixed; top: 0; left: 0; right: 0;
+            background: rgba(255,255,255,.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 1px 12px rgba(0,0,0,.06);
+            z-index: 1000;
+            transition: box-shadow .3s;
+        }
+        .navbar .container {
+            display: flex; align-items: center; justify-content: space-between;
+            height: 64px;
+        }
+        .logo {
+            font-size: 20px; font-weight: 700;
+            background: linear-gradient(135deg, #1a73e8, #0d47a1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-links { display: flex; gap: 32px; list-style: none; }
+        .nav-links a {
+            font-size: 15px; font-weight: 500; color: #555;
+            transition: color .25s; position: relative;
+        }
+        .nav-links a::after {
+            content: ''; position: absolute; left: 0; bottom: -4px;
+            width: 0; height: 2px; background: #1a73e8;
+            transition: width .25s;
+        }
+        .nav-links a:hover { color: #1a73e8; }
+        .nav-links a:hover::after { width: 100%; }
+        .menu-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+        .menu-toggle span { display: block; width: 26px; height: 3px; background: #333; border-radius: 2px; transition: .3s; }
+
+        /* ===== Hero ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex; align-items: center; justify-content: center;
+            background: linear-gradient(135deg, #0d47a1 0%, #1976d2 50%, #42a5f5 100%);
+            color: #fff; text-align: center; padding: 100px 20px 60px;
+        }
+        .hero h1 {
+            font-size: clamp(32px, 6vw, 56px);
+            font-weight: 800; margin-bottom: 16px;
+            letter-spacing: 2px;
+        }
+        .hero p {
+            font-size: clamp(16px, 2.5vw, 22px);
+            opacity: .9; margin-bottom: 12px;
+            max-width: 640px; margin-left: auto; margin-right: auto;
+        }
+        .hero .sub {
+            font-size: 15px; opacity: .7; margin-bottom: 36px;
+        }
+        .hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .btn {
+            display: inline-block; padding: 14px 36px; border-radius: 50px;
+            font-size: 16px; font-weight: 600; transition: all .3s;
+        }
+        .btn-primary {
+            background: #fff; color: #0d47a1;
+        }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+        .btn-outline {
+            border: 2px solid #fff; color: #fff;
+        }
+        .btn-outline:hover { background: rgba(255,255,255,.15); transform: translateY(-2px); }
+
+        /* ===== 通用标题 ===== */
+        .section-title {
+            text-align: center; margin-bottom: 48px;
+        }
+        .section-title h2 {
+            font-size: clamp(24px, 4vw, 34px);
+            font-weight: 700; color: #1a1a2e;
+            margin-bottom: 12px;
+        }
+        .section-title p {
+            font-size: 16px; color: #888;
+            max-width: 560px; margin: 0 auto;
+        }
+        .section-title .line {
+            width: 50px; height: 3px; background: #1a73e8;
+            margin: 14px auto 0; border-radius: 2px;
+        }
+
+        section { padding: 80px 0; }
+
+        /* ===== 关于我们 ===== */
+        .about { background: #f8f9fb; }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px; align-items: center;
+        }
+        .about-text p { margin-bottom: 16px; color: #555; font-size: 15px; }
+        .about-stats {
+            display: grid; grid-template-columns: repeat(2,1fr); gap: 20px;
+        }
+        .stat-card {
+            background: #fff; border-radius: 16px; padding: 28px 20px;
+            text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,.05);
+            transition: transform .3s;
+        }
+        .stat-card:hover { transform: translateY(-4px); cursor: pointer; }
+        .stat-card .num {
+            font-size: 32px; font-weight: 800; color: #1a73e8;
+        }
+        .stat-card .label { font-size: 14px; color: #888; margin-top: 4px; }
+
+        /* ===== 服务 ===== */
+        .services { background: #fff; }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+        .service-card {
+            background: #f8f9fb; border-radius: 16px; padding: 36px 24px;
+            text-align: center; transition: all .3s;
+            border: 1px solid transparent;
+        }
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: #1a73e8;
+            box-shadow: 0 12px 32px rgba(26,115,232,.12);
+        }
+        .service-card .icon {
+            width: 64px; height: 64px; margin: 0 auto 18px;
+            background: linear-gradient(135deg, #e3edfb, #c5ddfa);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 28px;
+        }
+        .service-card h3 { font-size: 18px; margin-bottom: 10px; }
+        .service-card p { font-size: 14px; color: #777; line-height: 1.7; margin-bottom: 16px; }
+        .service-card .card-btn {
+            display: inline-block; padding: 8px 24px; border-radius: 50px;
+            background: #1a73e8; color: #fff; font-size: 13px; font-weight: 500;
+            transition: all .3s;
+        }
+        .service-card .card-btn:hover { background: #0d47a1; transform: translateY(-1px); }
+
+        /* ===== 优势 ===== */
+        .advantages { background: #f8f9fb; }
+        .adv-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+        }
+        .adv-card {
+            background: #fff; border-radius: 16px; padding: 32px 24px;
+            text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,.04);
+        }
+        .adv-card .icon emoji { font-size: 40px; display: block; margin-bottom: 14px; }
+        .adv-card h3 { font-size: 17px; margin-bottom: 8px; }
+        .adv-card p { font-size: 14px; color: #777; }
+
+        /* ===== 联系 ===== */
+        .contact { background: #fff; }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+        }
+        .contact-info h3 { font-size: 20px; margin-bottom: 20px; }
+        .contact-item {
+            display: flex; align-items: flex-start; gap: 14px;
+            margin-bottom: 18px;
+        }
+        .contact-item .ci-icon {
+            width: 40px; height: 40px; flex-shrink: 0;
+            background: #e3edfb; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 18px;
+        }
+        .contact-item .ci-text { font-size: 15px; color: #555; }
+        .contact-item .ci-label { font-size: 13px; color: #999; }
+        .contact-map {
+            border-radius: 16px; overflow: hidden;
+            min-height: 300px;
+            background: #f0f0f0;
+            display: flex; align-items: center; justify-content: center;
+            color: #aaa; font-size: 14px;
+        }
+        .contact-map iframe {
+            width: 100%; height: 100%; min-height: 300px; border: 0;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background: #1a1a2e; color: #aaa;
+            padding: 40px 0 24px; text-align: center;
+        }
+        footer .container { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+        footer .logo { font-size: 18px; }
+        footer p { font-size: 13px; }
+        footer a { color: #1a73e8; }
+
+        /* ===== 回到顶部 ===== */
+        .back-top {
+            position: fixed; bottom: 32px; right: 32px;
+            width: 44px; height: 44px; border-radius: 50%;
+            background: #1a73e8; color: #fff; border: none;
+            font-size: 20px; cursor: pointer;
+            display: none; align-items: center; justify-content: center;
+            box-shadow: 0 4px 12px rgba(26,115,232,.3);
+            transition: all .3s; z-index: 999;
+        }
+        .back-top:hover { transform: translateY(-3px); }
+
+        /* ===== 响应式 ===== */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed; top: 64px; left: 0; right: 0;
+                background: #fff; flex-direction: column;
+                padding: 20px 24px; gap: 16px;
+                box-shadow: 0 8px 24px rgba(0,0,0,.08);
+                transform: translateY(-120%); opacity: 0;
+                transition: all .35s; pointer-events: none;
+            }
+            .nav-links.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
+            .menu-toggle { display: flex; }
+            .about-grid, .contact-grid { grid-template-columns: 1fr; }
+            .about-stats { grid-template-columns: repeat(2, 1fr); }
+            .hero-btns { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== 导航栏 ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">深圳恒科空调</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">关于我们</a></li>
+                <li><a href="#services">服务项目</a></li>
+                <li><a href="#advantages">核心优势</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>深圳市恒科空调维修服务有限公司</h1>
+            <p>专业 · 高效 · 值得信赖</p>
+            <p class="sub">专注于空调维修、安装、清洗、保养一站式服务</p>
+            <div class="hero-btns">
+                <a href="tel:13537780759" class="btn btn-primary">📞 立即致电</a>
+                <a href="#services" class="btn btn-outline">了解服务</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 关于我们 ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>关于我们</h2>
+                <p>深圳市恒科空调维修服务有限公司，致力于为深圳及周边地区提供高品质的空调服务</p>
+                <div class="line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>深圳市恒科空调维修服务有限公司是一家经工商注册的正规空调服务企业，多年来深耕深圳市场，积累了丰富的行业经验与技术实力。我们拥有一支技术过硬、经验丰富的专业维修团队，能够快速、准确地诊断各类空调故障，并提供高效可靠的维修方案。</p>
+                    <p>无论是家用分体空调、中央空调、商用空调，还是多联机系统，恒科空调都能为您提供从维修、安装到清洗保养的全链条服务。我们始终坚持"客户至上、诚信经营"的理念，以合理的价格、透明的收费和优质的售后，赢得了广大客户的信赖与好评。</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="num">10+</div>
+                        <div class="label">年行业经验</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="num">5K+</div>
+                        <div class="label">服务客户</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="num">98%</div>
+                        <div class="label">客户满意度</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="num">2H</div>
+                        <div class="label">快速响应</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 服务项目 ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>服务项目</h2>
+                <p>全方位空调服务，一站式解决您的空调问题</p>
+                <div class="line"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon">🔧</div>
+                    <h3>空调维修</h3>
+                    <p>快速诊断各类空调故障，包括不制冷/不制热、漏水、噪音大、压缩机故障等，原厂配件保障维修质量。</p>
+                    <a href="tel:13537780759" class="card-btn">📞 咨询预约</a>
+                </div>
+                <div class="service-card">
+                    <div class="icon">📦</div>
+                    <h3>空调安装</h3>
+                    <p>专业安装新空调，包括分体机、中央空调、天花机等，规范施工，安全可靠，确保运行效果最佳。</p>
+                    <a href="tel:13537780759" class="card-btn">📞 咨询预约</a>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🧹</div>
+                    <h3>空调清洗</h3>
+                    <p>深度清洗空调内外机，有效去除细菌、霉菌和积尘，改善空气质量，降低能耗，延长设备寿命。</p>
+                    <a href="tel:13537780759" class="card-btn">📞 咨询预约</a>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🔄</div>
+                    <h3>空调移机</h3>
+                    <p>专业拆装移机服务，规范收氟、拆卸、安装、调试流程，确保移机后空调正常运行。</p>
+                    <a href="tel:13537780759" class="card-btn">📞 咨询预约</a>
+                </div>
+                <div class="service-card">
+                    <div class="icon">💧</div>
+                    <h3>加氟/补漏</h3>
+                    <p>专业检测制冷剂压力，精确加氟（加雪种），查找并修补制冷管路泄漏点，恢复制冷效果。</p>
+                    <a href="tel:13537780759" class="card-btn">📞 咨询预约</a>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🛡️</div>
+                    <h3>保养套餐</h3>
+                    <p>定期保养服务，包括全面检查、滤网清洗、电路检测、性能调试等，让空调始终保持良好状态。</p>
+                    <a href="tel:13537780759" class="card-btn">📞 咨询预约</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 核心优势 ===== -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <div class="section-title">
+                <h2>核心优势</h2>
+                <p>为什么选择恒科空调？</p>
+                <div class="line"></div>
+            </div>
+            <div class="adv-grid">
+                <div class="adv-card">
+                    <div class="icon emoji">👨‍🔧</div>
+                    <h3>专业团队</h3>
+                    <p>所有师傅持证上岗，经过严格培训考核，拥有多年一线实战经验，技术精湛。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="icon emoji">💰</div>
+                    <h3>价格透明</h3>
+                    <p>先检测报价，后维修施工，绝不乱收费。所有项目明码标价，让您消费得明明白白。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="icon emoji">⚡</div>
+                    <h3>快速响应</h3>
+                    <p>接到报修后2小时内快速响应，及时上门服务，为您解决酷暑之急。</p>
+                </div>
+                <div class="adv-card">
+                    <div class="icon emoji">🛡️</div>
+                    <h3>售后保障</h3>
+                    <p>维修后提供质保服务，让您无后顾之忧。完善的售后体系，随时为您解决问题。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 联系我们 ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>联系我们</h2>
+                <p>随时为您服务，欢迎来电咨询</p>
+                <div class="line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>联系方式</h3>
+                    <div class="contact-item">
+                        <div class="ci-icon">📞</div>
+                        <div>
+                            <div class="ci-label">服务热线</div>
+                            <div class="ci-text"><a href="tel:13537780759" style="color:#1a73e8;font-weight:600;font-size:20px;">135-3778-0759</a></div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="ci-icon">📍</div>
+                        <div>
+                            <div class="ci-label">公司地址</div>
+                            <div class="ci-text">深圳市罗湖区东湖街道新平村105号101</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="ci-icon">🕐</div>
+                        <div>
+                            <div class="ci-label">服务时间</div>
+                            <div class="ci-text">周一至周日 8:00 — 22:00<br>节假日照常服务</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="ci-icon">🌐</div>
+                        <div>
+                            <div class="ci-label">服务区域</div>
+                            <div class="ci-text">深圳市全境及周边区域</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://uri.amap.com/marker?position=114.1555,22.5733&name=%E6%B7%B1%E5%9C%B3%E6%81%92%E7%A7%91%E7%A9%BA%E8%B0%83&src=web"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <div class="container">
+            <div class="logo" style="-webkit-text-fill-color:#fff;">深圳市恒科空调维修服务有限公司</div>
+            <p>服务热线：<a href="tel:13537780759">135-3778-0759</a></p>
+            <p>&copy; 2026 深圳市恒科空调维修服务有限公司 版权所有</p>
+            <p style="font-size:12px;opacity:.6;">本网站仅供展示用途</p>
+        </div>
+    </footer>
+
+    <!-- ===== 回到顶部 ===== -->
+    <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+    <script>
+        // 移动端菜单
+        const toggle = document.getElementById('menuToggle');
+        const links = document.getElementById('navLinks');
+        toggle.addEventListener('click', () => links.classList.toggle('open'));
+        links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+        // 回到顶部
+        const backTop = document.getElementById('backTop');
+        window.addEventListener('scroll', () => {
+            backTop.style.display = window.scrollY > 400 ? 'flex' : 'none';
+        });
+        backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+        // 导航栏滚动阴影
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.style.boxShadow = window.scrollY > 10 ? '0 2px 20px rgba(0,0,0,.1)' : '0 1px 12px rgba(0,0,0,.06)';
+        });
+    </script>
+</body>
+</html>
